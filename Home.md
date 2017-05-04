@@ -13,5 +13,9 @@ For the components that need to be prepared.
 6. Ultrasonic Sensor (You may need it for further development)
 7. Servo (You may need it for further development)
 8. Cables
+9. Wheels
+
+# How Can I Applied This Cart
+The ultrasonic sensor and infrared obstacle avoidance sensor has been used for several places such as 
 
 
