@@ -3,3 +3,5 @@ The main part of the Arduino car is the obstacle avoidance sensor. The Infrared 
 
 ![](http://media1.arduiner.com/5996/the-infrared-barrier-modules-arduino-obstacle-avoidance-dolly-obstacle-avoidance-sensor.jpg)
 
+The following graph shows how to connect the infrared sensor with Arduidno. 
+![](https://i1.wp.com/henrysbench.capnfatz.com/wp-content/uploads/2015/06/IR-Collision-Detection-Module-Arduino-Tutorial-Hook-Up.png?w=504)
