@@ -16,6 +16,6 @@ For the components that need to be prepared.
 9. Wheels
 
 # How Can I Applied This Cart
-The ultrasonic sensor and infrared obstacle avoidance sensor has been used for several places such as 
+The ultrasonic sensor and infrared obstacle avoidance sensor has been used for several places such as “the eyes of robot”. Many robots use ultrasonic sensor and infrared obstacle avoidance sensor on robot or machine so that these machine can find the "ways" by themselves and they will not hit the obstacles. 
 
 
