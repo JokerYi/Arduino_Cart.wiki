@@ -1,9 +1,11 @@
 For further development, the Arduino Cart can add the Ultrasonic Sensor with the Servo to improve the accuracy of obstacle avoidance. 
 
 The HC-SR04 ultrasonic sensor uses sonar to determine distance to an object like bats do. It offers excellent non-contact range detection with high accuracy and stable readings in an easy-to-use package. From 2cm to 400 cm or 1” to 13 feet. It operation is not affected by sunlight or black material like Sharp rangefinders are (although acoustically soft materials like cloth can be difficult to detect). It comes complete with ultrasonic transmitter and receiver module. 
+[3](http://randomnerdtutorials.com/complete-guide-for-ultrasonic-sensor-hc-sr04/)
 ![](http://img.dxcdn.com/productimages/sku_416860_1.jpg)
 
 Servos have integrated gears and a shaft that can be precisely controlled. Standard servos allow the shaft to be positioned at various angles, usually between 0 and 180 degrees. Continuous rotation servos allow the rotation of the shaft to be set to various speeds. The servo in this system is to help the ultrasonic sensor changes three directions and comparing with data with finite state machine.
+[4](http://www.instructables.com/id/How-to-usa-a-Servo-motor-Arduino-Tutorial/)
 ![](https://cdn-learn.adafruit.com/assets/assets/000/002/305/medium800/learn_arduino_motor_servo.jpg?1396781543)
 
 
