@@ -2,3 +2,6 @@ The L298N Motor Drive Controller is a dual full bridge driver. It can run two DC
 
 
 ![](https://coeleveld.com/wp-content/uploads/2016/10/Arduino_Stepper_L298N_02.jpg)
+
+
+Here is how to connect the 
