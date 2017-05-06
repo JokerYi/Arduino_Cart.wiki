@@ -14,6 +14,7 @@ For the components that need to be prepared.
 7. Servo (You may need it for further development)
 8. Cables
 9. Wheels
+![](https://raw.githubusercontent.com/JokerYi/Arduino_Cart/master/IMG_8550.JPG)
 
 # How Can I Applied This Cart
 The ultrasonic sensor and infrared obstacle avoidance sensor has been used for several places such as “the eyes of robot”. Many robots use ultrasonic sensor and infrared obstacle avoidance sensor on robot or machine so that these machine can find the "ways" by themselves and they will not hit the obstacles. 
